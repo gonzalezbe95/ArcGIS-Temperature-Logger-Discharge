@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore logs
+*.log
